@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container mt-4">
+    <div class="card shadow p-4">
+        <h2 class="mb-3 text-success">Add New Donation</h2>
+        <p>Thank you for helping the community, {{ user.name }}.</p>
+
+        <form method="POST" action="{{ url_for('add_donation') }}">
+
+            <div class="mb-3">
+                <label class="form-label">Food Name</label>
+                <input type="text" name="food_item" class="form-control" required
+                       placeholder="Example: Cooked Rice, Bread Packets">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Quantity</label>
+                <input type="text" name="quantity" class="form-control" required
+                       placeholder="Example: 10 Plates, 5 Kg">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Pickup Address</label>
+                <textarea name="pickup_address" class="form-control" rows="2" required
+                          placeholder="House No., Street, Area, City"></textarea>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Contact Number</label>
+                <input type="text" name="contact" class="form-control" required
+                                placeholder="Example: 9999999999">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Pickup Date & Time</label>
+                <input type="datetime-local" name="pickup_datetime" class="form-control">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Additional Notes (Optional)</label>
+                <textarea name="notes" class="form-control" rows="2" 
+                          placeholder="Any special instructions (e.g., food still warm, needs cooling)"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-success px-4">Submit Donation</button>
+            <a href="{{ url_for('dashboard') }}" class="btn btn-secondary ms-2">Cancel</a>
+
+        </form>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodDonate</title>
+
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #f3f5f4;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        .navbar {
+            background: #1f262d;
+            padding: 12px 35px;
+        }
+
+        .hero-card {
+            background: #ffffff;
+            border-radius: 20px;
+            padding: 50px 40px;
+            box-shadow: 0px 10px 25px rgba(0,0,0,0.1);
+            max-width: 900px;
+            margin: 80px auto;
+            text-align: center;
+        }
+
+        .hero-title {
+            font-size: 36px;
+            font-weight: 700;
+            color: #245a2a;
+        }
+
+        .hero-subtext {
+            color: #555;
+            font-size: 18px;
+            margin-top: 10px;
+        }
+
+        .btn-green {
+            background: #2d7f32;
+            color: white;
+            padding: 10px 30px;
+            font-size: 17px;
+            border-radius: 10px;
+        }
+
+        .btn-green:hover {
+            background: #256b29;
+        }
+
+        .btn-outline-green {
+            border: 2px solid #2d7f32;
+            color: #2d7f32;
+            padding: 10px 30px;
+            font-size: 17px;
+            border-radius: 10px;
+        }
+
+        .btn-outline-green:hover {
+            background: #2d7f32;
+            color: white;
+        }
+
+        .feature-title {
+            font-size: 22px;
+            font-weight: 600;
+            color: #245a2a;
+            margin-top: 25px;
+        }
+
+        .feature-text {
+            max-width: 280px;
+            margin: auto;
+            color: #444;
+            font-size: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-dark">
+        <a class="navbar-brand fs-4 fw-bold text-white" href="#">FoodDonate</a>
+        <div class="ms-auto">
+            <a href="/login" class="text-white me-3">Login</a>
+            <a href="/register" class="text-white">Register</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero-card">
+        <h1 class="hero-title">Welcome to FoodDonate</h1>
+
+        <p class="hero-subtext">
+            A simple, clean and reliable platform to connect food donors with NGOs.<br>
+            Reduce waste. Support communities. Make a difference.
+        </p>
+
+        <div class="mt-4">
+            <a href="{{ url_for('register') }}" class="btn btn-success px-4 py-2">
+    Get Started</a>
+            <a href="/login" class="btn btn-outline-green">Login</a>
+        </div>
+    </div>
+
+    <!-- Features Section -->
+    <div class="container text-center mb-5">
+
+        <div class="row justify-content-center">
+
+            <div class="col-md-4">
+                <h3 class="feature-title">Easy Donations</h3>
+                <p class="feature-text">
+                    Offer extra food in just a few clicks with a beautifully designed UI.
+                </p>
+            </div>
+
+            <div class="col-md-4">
+                <h3 class="feature-title">NGO Pickup</h3>
+                <p class="feature-text">
+                    Nearby NGOs get notified instantly and can pick up food safely.
+                </p>
+            </div>
+
+            <div class="col-md-4">
+                <h3 class="feature-title">Real Impact</h3>
+                <p class="feature-text">
+                    Your contribution directly supports communities in need.
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
